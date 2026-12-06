@@ -1,0 +1,8 @@
+{
+  "appId": "com.shrimaymedical.bpdiabetes",
+  "appName": "Shrimay BP Diabetes",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

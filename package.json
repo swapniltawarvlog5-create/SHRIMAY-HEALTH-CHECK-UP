@@ -1,0 +1,14 @@
+{
+  "name": "shrimay-bp-diabetes-tracker",
+  "version": "1.0.0",
+  "description": "BP & Diabetes Customer Health Record Manager Android App",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
